@@ -18,11 +18,11 @@
     "test:all": "vite build && node scripts/ground-scan.mjs && node scripts/curve-regression.mjs && node scripts/lap-offsets.mjs && node scripts/corridor-escape.mjs && node scripts/stick-check.mjs && node scripts/launch-straight.mjs && node scripts/audio-silence.mjs && node scripts/finish-panel.mjs"
   },
   "devDependencies": {
-    "vite": "^7.1.7"
+    "vite": "^7.3.8"
   },
   "dependencies": {
     "@capacitor/android": "^8.5.3",
-    "@capacitor/cli": "^7.6.9",
+    "@capacitor/cli": "^7.6.11",
     "@capacitor/core": "^8.5.3",
     "cannon-es": "^0.20.0",
     "three": "^0.180.0"
